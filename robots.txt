@@ -1,0 +1,7 @@
+# robots.txt для сайта Семейные связи
+# После покупки домена замените https://example.com/ на ваш адрес сайта.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
