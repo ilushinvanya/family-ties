@@ -1,5 +1,7 @@
 const CARD_W=132,CARD_H=82,CANVAS_W=1980,CANVAS_H=770;
 let currentLang='ru', centerPersonId='husband';
+const PATH_LANG=(()=>{const m=location.pathname.match(/^\/(en|es|ru)(\/|$)/);return m?m[1]:'ru';})();
+function switchSeoLang(lang){['ru','en','es'].forEach(l=>{const el=document.getElementById('seo-'+l);if(el)el.hidden=l!==lang;});}
 const REL_CLASS={self:'rel-self',blood:'rel-blood',inlaw:'rel-inlaw',descriptive:'rel-descriptive'};
 const i18n={
 	ru:{pageTitle:'Семейные связи — кто кому кем приходится',metaDesc:'Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.',mainTitle:'Семейные связи',
@@ -414,6 +416,7 @@ function updateMeta(lang) {
 
 function setLang(lang) {
 	currentLang = lang;
+	switchSeoLang(lang);
 	document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.id === 'lang_' + lang));
 	applyTranslations(lang);
 	updateMeta(lang);
@@ -498,5 +501,5 @@ function filterTerms() {
 
 drawSvgConnections();
 buildCards();
-setLang('ru');
+setLang(PATH_LANG);
 selectCenter('husband');

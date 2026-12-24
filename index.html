@@ -3,19 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!--
-  SEO-заметка: после покупки домена замените https://example.com/ на ваш адрес
-  в тегах og:url, og:image, twitter:image, в JSON-LD ниже, а также в robots.txt и sitemap.xml.
-  Canonical (./), стили, скрипт и иконки подключены относительными путями и работают на любом домене.
--->
 <title data-i18n="pageTitle">Семейные связи — кто кому кем приходится</title>
 <meta name="description" content="Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.">
 <meta name="keywords" content="Семейные связи, семейное древо, родословная, степень родства, родственные связи, кто кому кем приходится, названия родственников, калькулятор родственных связей, шурин, деверь, золовка, свояченица, свёкор, тесть, тёща, сват, невестка, зять">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0f172a">
-<link rel="canonical" href="./">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://family-ties.online/ru/">
+<link rel="alternate" hreflang="ru" href="https://family-ties.online/ru/">
+<link rel="alternate" hreflang="en" href="https://family-ties.online/en/">
+<link rel="alternate" hreflang="es" href="https://family-ties.online/es/">
+<link rel="alternate" hreflang="x-default" href="https://family-ties.online/ru/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Семейные связи">
@@ -24,8 +23,8 @@
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:title" content="Семейные связи — кто кому кем приходится">
 <meta property="og:description" content="Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.">
-<meta property="og:url" content="https://example.com/">
-<meta property="og:image" content="https://example.com/og-image.png">
+<meta property="og:url" content="https://family-ties.online/">
+<meta property="og:image" content="https://family-ties.online/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -33,26 +32,27 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Семейные связи — кто кому кем приходится">
 <meta name="twitter:description" content="Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.">
-<meta name="twitter:image" content="https://example.com/og-image.png">
+<meta name="twitter:image" content="https://family-ties.online/og-image.png">
 
-<link rel="stylesheet" href="style.css"/>
+<link rel="stylesheet" href="/style.css"/>
+<link rel="stylesheet" href="/seo-lang.css"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://example.com/#website",
-      "url": "https://example.com/",
+      "@id": "https://family-ties.online/#website",
+      "url": "https://family-ties.online/",
       "name": "Семейные связи",
       "description": "Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.",
       "inLanguage": ["ru", "en", "es"]
     },
     {
       "@type": "WebApplication",
-      "@id": "https://example.com/#webapp",
+      "@id": "https://family-ties.online/#webapp",
       "name": "Семейные связи",
-      "url": "https://example.com/",
+      "url": "https://family-ties.online/",
       "description": "Семейные связи: нажмите на любого родственника и узнайте, кто кому кем приходится — шурин, деверь, золовка, сват. Онлайн и бесплатно.",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "Any",
@@ -64,7 +64,7 @@
         "priceCurrency": "RUB"
       },
       "inLanguage": ["ru", "en", "es"],
-      "isPartOf": { "@id": "https://example.com/#website" },
+      "isPartOf": { "@id": "https://family-ties.online/#website" },
       "featureList": [
         "Интерактивная схема семьи из 33 человек в пяти поколениях с расчётом родственных связей",
         "Автоматический расчёт родственных связей при выборе любого человека",
@@ -75,9 +75,9 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://example.com/#faq",
+      "@id": "https://family-ties.online/#faq",
       "inLanguage": "ru",
-      "isPartOf": { "@id": "https://example.com/#website" },
+      "isPartOf": { "@id": "https://family-ties.online/#website" },
       "mainEntity": [
         {
           "@type": "Question",
@@ -183,7 +183,7 @@
     </div>
   </noscript>
 
-  <section class="seo-section" aria-labelledby="seoTitle">
+  <section class="seo-section" id="seo-ru" aria-labelledby="seoTitle">
     <h2 id="seoTitle">Кто кому кем приходится — Семейные связи</h2>
     <p>Перед вами Семейные связи семьи из 33 человек в пяти поколениях. Нажмите на любую карточку — и все родственные связи пересчитаются относительно выбранного человека: на каждой карточке появится название связи с ним — тесть или тёща, шурин или золовка, деверь или свояченица, сват или сватья.</p>
     <p>Сервис помогает разобраться в названиях родственных связей, узнать степень родства и быстро выяснить, кто кому кем приходится в большой семье. Всё работает бесплатно, без регистрации и установки; интерфейс переключается между русским, английским и испанским языками.</p>
@@ -246,8 +246,133 @@
       <p>Нажмите на карточку любого из 33 родственников — он станет точкой отсчёта, и на остальных карточках появятся названия связей относительно него. Поиск помогает подсветить родственников по названию связи, например «шурин» или «сват», а кнопки RU, EN и ES переключают язык интерфейса.</p>
     </article>
   </section>
+
+  <section class="seo-section" id="seo-en" hidden aria-labelledby="seoTitleEn">
+    <h2 id="seoTitleEn">Who is who in the family — Family Connections</h2>
+    <p>Family Connections is an interactive diagram of a family of 33 people across five generations. Click any card and every kinship term recalculates relative to the selected person: each card shows the exact term — father-in-law or mother-in-law, brother-in-law or sister-in-law, co-parent-in-law and more.</p>
+    <p>The service helps you understand kinship terminology, the degree of a relationship and who is called what in an extended family. Everything is free, with no registration or installation; the interface switches between English, Russian and Spanish.</p>
+
+    <h3>How to use the family tree</h3>
+    <ul>
+      <li>Click a person card — it becomes the point of reference, and every other card shows how that relative is related to the selected person.</li>
+      <li>Type a kinship term or a name into the search box to highlight the matching cards, for example “brother-in-law” or “son-in-law”.</li>
+      <li>Switch language with the EN, RU or ES buttons — labels and all kinship terms are translated.</li>
+      <li>Badge colour hints at the type of connection: green — blood relatives, violet — in-laws, grey — extended connection.</li>
+    </ul>
+
+    <h3>Essential kinship terms</h3>
+    <dl class="glossary">
+      <div><dt>Brother-in-law</dt><dd>the brother of your wife (шурин) or of your husband (деверь)</dd></div>
+      <div><dt>Sister-in-law</dt><dd>the sister of your wife (свояченица) or of your husband (золовка)</dd></div>
+      <div><dt>Father-in-law</dt><dd>the father of your wife (тесть) or of your husband (свёкор)</dd></div>
+      <div><dt>Mother-in-law</dt><dd>the mother of your wife (тёща) or of your husband (свекровь)</dd></div>
+      <div><dt>Son-in-law</dt><dd>the husband of your daughter or of your sister (зять)</dd></div>
+      <div><dt>Daughter-in-law</dt><dd>the wife of your son or of your brother (невестка, сноха)</dd></div>
+      <div><dt>Co-parent-in-law</dt><dd>the parents of one spouse in relation to the parents of the other spouse: сват (father) and сватья (mother)</dd></div>
+      <div><dt>Co-brother-in-law</dt><dd>the husband of your wife's sister (свояк)</dd></div>
+      <div><dt>Uncle</dt><dd>the brother of a parent (дядя)</dd></div>
+      <div><dt>Aunt</dt><dd>the sister of a parent (тётя)</dd></div>
+      <div><dt>Nephew / Niece</dt><dd>the son or daughter of a sibling (племянник, племянница)</dd></div>
+      <div><dt>First cousin</dt><dd>a child of one's uncle or aunt (двоюродный брат, двоюродная сестра)</dd></div>
+      <div><dt>Second cousin</dt><dd>a child of one's first cousin (троюродный брат, троюродная сестра)</dd></div>
+    </dl>
+
+    <h2>Frequently asked questions about kinship</h2>
+
+    <article class="faq-item">
+      <h3>What is a brother-in-law?</h3>
+      <p>A brother-in-law is the brother of your wife (шурин) or of your husband (деверь). The sister of your wife is your sister-in-law (свояченица).</p>
+    </article>
+    <article class="faq-item">
+      <h3>What are dever and zolovka?</h3>
+      <p>Dever (деверь) is the brother of your husband, and zolovka (золовка) is the sister of your husband.</p>
+    </article>
+    <article class="faq-item">
+      <h3>What are svekr, svekrov, test and teshcha?</h3>
+      <p>Svekr (свёкор) and svekrov (свекровь) are the father and mother of a husband. Test (тесть) and teshcha (тёща) are the father and mother of a wife.</p>
+    </article>
+    <article class="faq-item">
+      <h3>What are svat and svatya?</h3>
+      <p>Svat (сват) and svatya (сватья) are the parents of one spouse in relation to the parents of the other spouse: svat is the father, svatya is the mother.</p>
+    </article>
+    <article class="faq-item">
+      <h3>What are zyat and nevestka?</h3>
+      <p>Zyat (зять) is the husband of a daughter, and also the husband of a sister. Nevestka, also known as snokha (сноха), is the wife of a son, and also the wife of a brother.</p>
+    </article>
+    <article class="faq-item">
+      <h3>What are first and second cousins?</h3>
+      <p>First cousins are the children of one's uncles and aunts. Second cousins are the children of one's first cousins.</p>
+    </article>
+    <article class="faq-item">
+      <h3>How do I use the interactive family tree?</h3>
+      <p>Click the card of any of the 33 relatives — that person becomes the point of reference, and every other card shows the kinship term relative to them. The search box highlights relatives by kinship term, for example “brother-in-law”, and the EN, RU and ES buttons switch the interface language.</p>
+    </article>
+  </section>
+
+  <section class="seo-section" id="seo-es" hidden aria-labelledby="seoTitleEs">
+    <h2 id="seoTitleEs">Quién es quién en la familia — Conexiones familiares</h2>
+    <p>Conexiones familiares es un esquema interactivo de una familia de 33 personas en cinco generaciones. Pulsa sobre cualquier tarjeta y todos los parentescos se recalculan respecto a la persona seleccionada: en cada tarjeta aparece el término exacto — suegro o suegra, cuñado o cuñada, consuegro y muchos más.</p>
+    <p>El servicio ayuda a entender la terminología del parentesco, el grado de relación y quién es quién en una familia extensa. Todo funciona gratis, sin registro ni instalación; la interfaz cambia entre español, ruso e inglés.</p>
+
+    <h3>Cómo usar el árbol familiar</h3>
+    <ul>
+      <li>Pulsa la tarjeta de una persona: se convierte en el punto de referencia y las demás tarjetas muestran qué parentesco tiene cada familiar con ella.</li>
+      <li>Escribe en el buscador un término de parentesco o un nombre para resaltar las tarjetas coincidentes, por ejemplo «cuñado» o «yerno».</li>
+      <li>Cambia de idioma con los botones ES, RU o EN: se traducen las etiquetas y todos los términos de parentesco.</li>
+      <li>El color de la insignia indica el tipo de conexión: verde — parientes consanguíneos, violeta — parientes políticos, gris — conexión extendida.</li>
+    </ul>
+
+    <h3>Términos de parentesco esenciales</h3>
+    <dl class="glossary">
+      <div><dt>Cuñado</dt><dd>el hermano de tu esposa (шурин) o de tu marido (деверь)</dd></div>
+      <div><dt>Cuñada</dt><dd>la hermana de tu esposa (свояченица) o de tu marido (золовка)</dd></div>
+      <div><dt>Suegro</dt><dd>el padre de tu esposa (тесть) o de tu marido (свёкор)</dd></div>
+      <div><dt>Suegra</dt><dd>la madre de tu esposa (тёща) o de tu marido (свекровь)</dd></div>
+      <div><dt>Yerno</dt><dd>el esposo de tu hija o de tu hermana (зять)</dd></div>
+      <div><dt>Nuera</dt><dd>la esposa de tu hijo o de tu hermano (невестка, сноха)</dd></div>
+      <div><dt>Consuegro</dt><dd>el padre de un cónyuge con respecto a los padres del otro cónyuge (сват)</dd></div>
+      <div><dt>Consuegra</dt><dd>la madre de un cónyuge con respecto a los padres del otro cónyuge (сватья)</dd></div>
+      <div><dt>Concuñado</dt><dd>el esposo de la hermana de tu esposa (свояк)</dd></div>
+      <div><dt>Tío</dt><dd>el hermano de un padre o de una madre (дядя)</dd></div>
+      <div><dt>Tía</dt><dd>la hermana de un padre o de una madre (тётя)</dd></div>
+      <div><dt>Sobrino / Sobrina</dt><dd>el hijo o la hija de un hermano o de una hermana (племянник, племянница)</dd></div>
+      <div><dt>Primo hermano / Prima hermana</dt><dd>el hijo o la hija de un tío o de una tía (двоюродный брат, двоюродная сестра)</dd></div>
+      <div><dt>Primo tercero / Prima tercera</dt><dd>el hijo o la hija de un primo hermano (троюродный брат, троюродная сестра)</dd></div>
+    </dl>
+
+    <h2>Preguntas frecuentes sobre el parentesco</h2>
+
+    <article class="faq-item">
+      <h3>¿Qué es un cuñado?</h3>
+      <p>Un cuñado es el hermano de tu esposa (шурин) o de tu marido (деверь). La hermana de tu esposa es tu cuñada (свояченица).</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Qué son el consuegro y la consuegra?</h3>
+      <p>El consuegro (сват) y la consuegra (сватья) son los padres de un cónyuge con respecto a los padres del otro cónyuge: el consuegro es el padre y la consuegra es la madre.</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Qué son suegro, suegra, yerno y nuera?</h3>
+      <p>El suegro y la suegra son el padre y la madre del cónyuge. El yerno (зять) es el esposo de la hija y también de la hermana; la nuera (невестка, сноха) es la esposa del hijo y también del hermano.</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Qué son el primo hermano y el primo tercero?</h3>
+      <p>Los primos hermanos son los hijos de los tíos o de las tías. Los primos terceros son los hijos de los primos hermanos.</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Qué es un concuñado?</h3>
+      <p>El concuñado (свояк) es el esposo de la cuñada: el marido de la hermana de tu esposa.</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Qué son el tío político y la tía política?</h3>
+      <p>El tío político es el esposo de la tía, y la tía política es la esposa del tío: parientes por afinidad y no por sangre.</p>
+    </article>
+    <article class="faq-item">
+      <h3>¿Cómo se usa el árbol familiar interactivo?</h3>
+      <p>Pulsa la tarjeta de cualquiera de los 33 parientes: esa persona se convierte en el punto de referencia y las demás tarjetas muestran el parentesco con ella. El buscador resalta parientes por término, por ejemplo «cuñado», y los botones ES, RU y EN cambian el idioma de la interfaz.</p>
+    </article>
+  </section>
 </div>
 
-<script src="script.js"></script>
+<script src="/script.js"></script>
 </body>
 </html>
