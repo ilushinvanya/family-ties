@@ -28,6 +28,6 @@ jobs:
           sudo apt-get install -y lftp
           lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_SERVER" <<EOF
           set ssl:verify-certificate no
-          mirror -R dist/ /
+          mirror -R dist/ public_html/
           quit
           EOF
