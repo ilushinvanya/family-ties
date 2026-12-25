@@ -75,11 +75,7 @@ const T = {
 			'Interface in English, Russian and Spanish'
 		],
 		faq: [
-			['What is a brother-in-law?', 'A brother-in-law is the brother of your wife (шурин) or of your husband (деверь). The sister of your wife is your sister-in-law (свояченица).'],
-			['What are dever and zolovka?', 'Dever (деверь) is the brother of your husband, and zolovka (золовка) is the sister of your husband.'],
-			['What are svekr, svekrov, test and teshcha?', 'Svekr (свёкор) and svekrov (свекровь) are the father and mother of a husband. Test (тесть) and teshcha (тёща) are the father and mother of a wife.'],
-			['What are svat and svatya?', 'Svat (сват) and svatya (сватья) are the parents of one spouse in relation to the parents of the other spouse: svat is the father, svatya is the mother.'],
-			['What are zyat and nevestka?', 'Zyat (зять) is the husband of a daughter, and also the husband of a sister. Nevestka, also known as snokha (сноха), is the wife of a son, and also the wife of a brother.'],
+			['What is a brother-in-law?', 'A brother-in-law is the brother of your wife or of your husband. The sister of your wife is your sister-in-law.'],
 			['What are first and second cousins?', 'First cousins are the children of one\'s uncles and aunts. Second cousins are the children of one\'s first cousins.'],
 			['How do I use the interactive family tree?', 'Click the card of any of the 33 relatives — that person becomes the point of reference, and every other card shows the kinship term relative to them. The search box highlights relatives by kinship term, for example “brother-in-law”, and the EN, RU and ES buttons switch the interface language.']
 		]
@@ -114,11 +110,11 @@ const T = {
 			'Interfaz en español, ruso e inglés'
 		],
 		faq: [
-			['¿Qué es un cuñado?', 'Un cuñado es el hermano de tu esposa (шурин) o de tu marido (деверь). La hermana de tu esposa es tu cuñada (свояченица).'],
-			['¿Qué son el consuegro y la consuegra?', 'El consuegro (сват) y la consuegra (сватья) son los padres de un cónyuge con respecto a los padres del otro cónyuge: el consuegro es el padre y la consuegra es la madre.'],
-			['¿Qué son suegro, suegra, yerno y nuera?', 'El suegro y la suegra son el padre y la madre del cónyuge. El yerno (зять) es el esposo de la hija y también de la hermana; la nuera (невестка, сноха) es la esposa del hijo y también del hermano.'],
+			['¿Qué es un cuñado?', 'Un cuñado es el hermano de tu esposa o de tu marido. La hermana de tu esposa es tu cuñada.'],
+			['¿Qué son el consuegro y la consuegra?', 'El consuegro y la consuegra son los padres de un cónyuge con respecto a los padres del otro cónyuge: el consuegro es el padre y la consuegra es la madre.'],
+			['¿Qué son suegro, suegra, yerno y nuera?', 'El suegro y la suegra son el padre y la madre del cónyuge. El yerno es el esposo de la hija y también de la hermana; la nuera es la esposa del hijo y también del hermano.'],
 			['¿Qué son el primo hermano y el primo tercero?', 'Los primos hermanos son los hijos de los tíos o de las tías. Los primos terceros son los hijos de los primos hermanos.'],
-			['¿Qué es un concuñado?', 'El concuñado (свояк) es el esposo de la cuñada: el marido de la hermana de tu esposa.'],
+			['¿Qué es un concuñado?', 'El concuñado es el esposo de la cuñada: el marido de la hermana de tu esposa.'],
 			['¿Qué son el tío político y la tía política?', 'El tío político es el esposo de la tía, y la tía política es la esposa del tío: parientes por afinidad y no por sangre.'],
 			['¿Cómo se usa el árbol familiar interactivo?', 'Pulsa la tarjeta de cualquiera de los 33 parientes: esa persona se convierte en el punto de referencia y las demás tarjetas muestran el parentesco con ella. El buscador resalta parientes por término, por ejemplo «cuñado», y los botones ES, RU y EN cambian el idioma de la interfaz.']
 		]
