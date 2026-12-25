@@ -14,7 +14,7 @@ const i18n={
 		originLabel:'Точка отсчёта:',originHint:'Кликните на любую карточку, чтобы сделать её центром.',
 		detailHeader:n=>`Связи относительно <span style="color:#b45309;">${n}</span>:`,
 		detailStats:(b,i,d)=>`Кровная родня: <b>${b}</b> • Свойственники: <b>${i}</b> • Дальние: <b>${d}</b>`,selfBadge:'ЭТО ВЫ'},
-	en:{pageTitle:'Family Connections & Kinship Calculator',metaDesc:'Family connections: click any relative to see who is who — brother-in-law, uncle, cousin and other kinship terms explained. Free, online, no sign-up.',mainTitle:'Family Connections',
+	en:{pageTitle:'Family Ties & Kinship Calculator',metaDesc:'Family ties: click any relative to see who is who — brother-in-law, uncle, cousin and other kinship terms explained. Free, online, no sign-up.',mainTitle:'Family Ties',
 		subTitle:'Click any person card — all relatives will recalculate relative to the selected person',
 		searchPlaceholder:'Search (brother-in-law, uncle, cousin)...',
 		gen_m2:'Generation −2 • Grandparents',gen_m1:'Generation −1 • Parents, Aunts & Uncles',
@@ -24,7 +24,7 @@ const i18n={
 		originLabel:'Point of Reference:',originHint:'Click any card to make it the centre and recalculate.',
 		detailHeader:n=>`Kinship terms relative to <span style="color:#b45309;">${n}</span>:`,
 		detailStats:(b,i,d)=>`Blood: <b>${b}</b> • In-laws: <b>${i}</b> • Extended: <b>${d}</b>`,selfBadge:'THIS IS YOU'},
-	es:{pageTitle:'Conexiones familiares y calculadora de parentesco',metaDesc:'Conexiones familiares: pulse sobre cualquier familiar y descubra qué parentesco le une — cuñado, suegro, sobrino y más. Gratis y online.',mainTitle:'Conexiones familiares',
+	es:{pageTitle:'Lazos familiares y calculadora de parentesco',metaDesc:'Lazos familiares: pulse sobre cualquier familiar y descubra qué parentesco le une — cuñado, suegro, sobrino y más. Gratis y online.',mainTitle:'Lazos familiares',
 		subTitle:'Haga clic en cualquier tarjeta — los parientes se recalcularán automáticamente',
 		searchPlaceholder:'Buscar (cuñado, suegro, sobrino)...',
 		gen_m2:'Generación −2 • Abuelos',gen_m1:'Generación −1 • Padres, Tíos',
@@ -422,7 +422,13 @@ function setLang(lang) {
 	updateMeta(lang);
 	updateCardTexts();
 	updateBanner();
+	const newPath = '/' + lang + '/';
+	if (location.pathname !== newPath) history.pushState({lang}, '', newPath);
 }
+window.addEventListener('popstate', () => {
+	const m = location.pathname.match(/^\/(en|es|ru)(\/|$)/);
+	setLang(m ? m[1] : 'ru');
+});
 
 function selectCenter(id) {
 	centerPersonId = id;

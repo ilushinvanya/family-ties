@@ -15,6 +15,19 @@ const T = {
 		currency: 'RUB',
 		browserReq: 'Требуется JavaScript и современный веб-браузер',
 		noscript: 'Для интерактивного пересчёта связей нужен JavaScript — включите его, чтобы нажимать на карточки.\n      Ниже описаны сервис и основные названия родственников.',
+		mainTitle: 'Семейные связи',
+		subTitle: 'Нажмите на любую карточку — все родственники пересчитаются относительно выбранного человека',
+		gen_m2: 'Поколение −2 • Бабушки и дедушки',
+		gen_m1: 'Поколение −1 • Родители, дяди и тёти',
+		gen_0: 'Поколение 0 • Муж и жена, братья и сёстры',
+		gen_p1: 'Поколение +1 • Дети и племянники',
+		gen_p2: 'Поколение +2 • Внуки',
+		legendSelf: 'Выбранный человек (Я)',
+		legendBlood: 'Кровная родня',
+		legendInlaw: 'Свойственники (термины через брак)',
+		legendDesc: 'Дальняя связь (описательная)',
+		legendMarriage: 'Брак (муж и жена)',
+		legendParentsChildren: 'Родители → Дети и братья/сёстры',
 		featureList: [
 			'Интерактивная схема семьи из 33 человек в пяти поколениях с расчётом родственных связей',
 			'Автоматический расчёт родственных связей при выборе любого человека',
@@ -33,14 +46,27 @@ const T = {
 		]
 	},
 	en: {
-		title: 'Family Connections — who is who in the family',
-		desc: 'Family Connections: click any relative and see who is who — brother-in-law, sister-in-law, father-in-law, cousin and other kinship terms explained. Free and online.',
-		keywords: 'family connections, family tree, kinship terms, kinship calculator, who is who in the family, relatives names, brother-in-law, sister-in-law, father-in-law, mother-in-law, son-in-law, daughter-in-law, cousin, uncle, aunt, nephew, niece, co-parent-in-law',
-		siteName: 'Family Connections',
+		title: 'Family Ties — who is who in the family',
+		desc: 'Family Ties: click any relative and see who is who — brother-in-law, sister-in-law, father-in-law, cousin and other kinship terms explained. Free and online.',
+		keywords: 'family ties, family tree, kinship terms, kinship calculator, who is who in the family, relatives names, brother-in-law, sister-in-law, father-in-law, mother-in-law, son-in-law, daughter-in-law, cousin, uncle, aunt, nephew, niece, co-parent-in-law',
+		siteName: 'Family Ties',
 		locale: 'en_US',
 		currency: 'USD',
 		browserReq: 'JavaScript and a modern web browser are required',
 		noscript: 'JavaScript is required for the interactive recalculation — enable it to click the cards.\n      The service and the main kinship terms are described below.',
+		mainTitle: 'Family Ties',
+		subTitle: 'Click any person card — all relatives will recalculate relative to the selected person',
+		gen_m2: 'Generation −2 • Grandparents',
+		gen_m1: 'Generation −1 • Parents, Aunts & Uncles',
+		gen_0: 'Generation 0 • Husband & Wife, Siblings',
+		gen_p1: 'Generation +1 • Children, Nieces & Nephews',
+		gen_p2: 'Generation +2 • Grandchildren',
+		legendSelf: 'Selected Person (Me)',
+		legendBlood: 'Blood Relatives',
+		legendInlaw: 'In-laws (Direct Marriage Terms)',
+		legendDesc: 'Extended / Descriptive Connection',
+		legendMarriage: 'Marriage (Husband & Wife)',
+		legendParentsChildren: 'Parents → Children & Sibling Lines',
 		featureList: [
 			'Interactive family diagram of 33 people across five generations with automatic kinship calculation',
 			'Automatic recalculation of kinship terms when any person is selected',
@@ -59,14 +85,27 @@ const T = {
 		]
 	},
 	es: {
-		title: 'Conexiones familiares — quién es quién en la familia',
-		desc: 'Conexiones familiares: pulse sobre cualquier familiar y descubra qué parentesco le une — cuñado, suegro, sobrino y más. Gratis y online.',
-		keywords: 'conexiones familiares, árbol genealógico, términos de parentesco, calculadora de parentesco, quién es quién en la familia, nombres de parientes, cuñado, cuñada, suegro, suegra, yerno, nuera, primo, tía, tío, sobrino, sobrina, consuegro',
-		siteName: 'Conexiones familiares',
+		title: 'Lazos familiares — quién es quién en la familia',
+		desc: 'Lazos familiares: pulse sobre cualquier familiar y descubra qué parentesco le une — cuñado, suegro, sobrino y más. Gratis y online.',
+		keywords: 'lazos familiares, árbol genealógico, términos de parentesco, calculadora de parentesco, quién es quién en la familia, nombres de parientes, cuñado, cuñada, suegro, suegra, yerno, nuera, primo, tía, tío, sobrino, sobrina, consuegro',
+		siteName: 'Lazos familiares',
 		locale: 'es_ES',
 		currency: 'EUR',
 		browserReq: 'Se requiere JavaScript y un navegador moderno',
 		noscript: 'Se necesita JavaScript para el recálculo interactivo — actívelo para pulsar las tarjetas.\n      El servicio y los principales términos de parentesco se describen abajo.',
+		mainTitle: 'Lazos familiares',
+		subTitle: 'Haga clic en cualquier tarjeta — los parientes se recalcularán automáticamente',
+		gen_m2: 'Generación −2 • Abuelos',
+		gen_m1: 'Generación −1 • Padres, Tíos',
+		gen_0: 'Generación 0 • Marido y mujer, Hermanos',
+		gen_p1: 'Generación +1 • Hijos, Sobrinos',
+		gen_p2: 'Generación +2 • Nietos',
+		legendSelf: 'Persona seleccionada (Yo)',
+		legendBlood: 'Parientes consanguíneos',
+		legendInlaw: 'Parientes políticos',
+		legendDesc: 'Conexión extendida / descriptiva',
+		legendMarriage: 'Matrimonio (marido y mujer)',
+		legendParentsChildren: 'Padres → Hijos y hermanos',
 		featureList: [
 			'Esquema familiar interactivo de 33 personas en cinco generaciones con cálculo automático de parentescos',
 			'Recalculación automática de los términos de parentesco al seleccionar cualquier persona',
@@ -129,6 +168,31 @@ function jsonLd(lang, pageUrl) {
 	return JSON.stringify({'@context': 'https://schema.org', '@graph': graph}, null, 2);
 }
 
+function replaceI18n(h, key, value) {
+	return h.replace(
+		new RegExp(`(data-i18n="${key}"[^>]*>)[^<]*(</)`,''),
+		(_, pre, post) => pre + value + post
+	);
+}
+
+function buildLegendHTML(t) {
+	const dots = [
+		['rel-self', t.legendSelf],
+		['rel-blood', t.legendBlood],
+		['rel-inlaw', t.legendInlaw],
+		['rel-descriptive', t.legendDesc]
+	];
+	const lines = [
+		['#e11d48', t.legendMarriage],
+		['#475569', t.legendParentsChildren]
+	];
+	return dots.map(([cls, label]) =>
+		`<span class="legend-item"><span class="dot ${cls}"></span>${label}</span>`
+	).join('') + lines.map(([color, label]) =>
+		`<span class="legend-item"><span class="line-sample" style="background:${color};"></span>${label}</span>`
+	).join('');
+}
+
 function buildPage(src, lang, pageUrl, keepAllSections) {
 	const t = T[lang];
 	let h = src;
@@ -154,6 +218,12 @@ function buildPage(src, lang, pageUrl, keepAllSections) {
 
 	h = h.replace(RU_NOSCRIPT, t.noscript);
 
+	['mainTitle','subTitle','gen_m2','gen_m1','gen_0','gen_p1','gen_p2'].forEach(k => {
+		if (t[k]) h = replaceI18n(h, k, t[k]);
+	});
+	h = h.replace(/(<div[^>]*id="legendBox"[^>]*>)[\s\S]*?(<\/div>)/,
+		(_, open, close) => open + buildLegendHTML(t) + close);
+
 	if (!keepAllSections) {
 		h = h.replace(/<section class="seo-section" id="seo-[a-z]+"[^>]*>[\s\S]*?<\/section>\s*/g, m => {
 			const id = m.match(/id="seo-([a-z]+)"/)[1];
@@ -165,7 +235,7 @@ function buildPage(src, lang, pageUrl, keepAllSections) {
 }
 
 function copyAssets() {
-	['style.css', 'seo-lang.css', 'script.js', 'sitemap.xml', 'robots.txt',
+	['style.css', 'script.js', 'sitemap.xml', 'robots.txt',
 	 'favicon.svg', 'apple-touch-icon.png', 'og-image.png'].forEach(f => {
 		fs.copyFileSync(path.join(ROOT, f), path.join(DIST, f));
 	});
